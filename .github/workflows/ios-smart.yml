@@ -1,6 +1,5 @@
 # Bouwt de SMART iPhone-app op een Mac van GitHub en zet hem in TestFlight.
-# Kopie van ios-vlot.yml: zelfde Apple-team, zelfde App Store Connect API-sleutel (zelfde Secrets als Robin en Vlot).
-# Zet dit bestand in .github/workflows/ van dezelfde repo als ios-vlot.yml, met de map smart/ ernaast.
+# Eigen repo smart-app (los van robin-apps sinds 8-12-2026). Secrets: APPLE_TEAM_ID, APPSTORE_KEY_ID, APPSTORE_ISSUER_ID, APPSTORE_PRIVATE_KEY.
 # Start met de hand: Actions, "iOS SMART", Run workflow.
 name: iOS SMART
 
@@ -85,6 +84,8 @@ jobs:
           BUILD: ${{ github.run_number }}
         run: |
           set -o pipefail
+          # smart-app starts counting runs at 1; the last build from robin-apps was 1.0.5 (5). Keep version and build rising.
+          BUILD=$((BUILD + 5))
           xcodebuild archive \
             -project App.xcodeproj -scheme App -configuration Release \
             -destination 'generic/platform=iOS' \
