@@ -1,0 +1,9 @@
+{
+  "name": "smart-ai-plugin",
+  "version": "0.1.0",
+  "description": "SMART on-device AI: Capacitor plugin SmartAI on Apple's FoundationModels. Nothing leaves the phone.",
+  "main": "index.js",
+  "files": ["ios/Sources", "Package.swift", "index.js"],
+  "capacitor": { "ios": { "src": "ios" } },
+  "peerDependencies": { "@capacitor/core": ">=8.0.0" }
+}
