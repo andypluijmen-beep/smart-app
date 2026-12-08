@@ -1,0 +1,27 @@
+{
+  "appId": "nl.alphaomega.smart",
+  "appName": "SMART",
+  "webDir": "www",
+  "server": {
+    "url": "https://smartcompassapp.com/app/",
+    "allowNavigation": [
+      "smartcompassapp.com",
+      "smart-regelingen.vercel.app"
+    ]
+  },
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#141210"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0,
+      "launchAutoHide": true,
+      "backgroundColor": "#141210",
+      "showSpinner": false
+    },
+    "LocalNotifications": {
+      "iconColor": "#C9A24B"
+    }
+  }
+}
